@@ -48,4 +48,4 @@ salt (16 bytes) | nonce (12 bytes) | ciphertext and GCM tag
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+No license is granted. All rights are reserved by the author.
