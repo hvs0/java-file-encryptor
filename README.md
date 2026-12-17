@@ -15,8 +15,18 @@ A small command-line tool that encrypts and decrypts files with a passphrase.
 
 ```sh
 mkdir -p out
-javac -d out src/FileEncryptor.java
+javac -d out src/*.java
 ```
+
+## Desktop window
+
+```sh
+java -cp out FileEncryptorGui
+```
+
+Pick a file, type a passphrase, then choose Encrypt or Decrypt.
+
+## Command line
 
 ## Usage
 
